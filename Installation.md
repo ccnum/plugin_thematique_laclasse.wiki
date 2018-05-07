@@ -4,8 +4,8 @@
 * Contenu éditorial
 * Agora
 * Espace ressources
-* Intervenant/thématique 1
-* Intervenant/thématique 2
+    * Intervenant/thématique 1
+    * Intervenant/thématique 2
 * 2016
 * Travail en cours
 * Classe 1
