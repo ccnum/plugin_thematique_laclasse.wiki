@@ -63,7 +63,9 @@
   
 ### Activer un site thématique après installation de SPIP (détaillé)
 
-- Configuration (en vert : à faire manuellement) 
+### 
+
+- Configuration(en gras : à faire manuellement) 
     - Contenu du site 
         - Titre du site 
         - Documents joints &gt; Activer 
@@ -82,14 +84,12 @@
         - Documents joints : gif, jpg, png, mp3, pdf (version 2.4.0) 
 
     - Configurer les URLs 
-        - URLs simples  (version 2.4.0) 
-
-  
+        - URLs simples  (version 2.4.0) 
 
 - Création de la structure de données 
-    - Rubriques avec les mot-clefs  (version 2.4.0) 
+    - Rubriques avec les mot-clefs  (version 2.4.0) 
         - Travail des classes (travail_en_cours) 
-        - Consignes (consignes) (&gt; Nom de l’intervenant(consignes)) 
+        - Consignes (consignes) (&gt; Nom de l’intervenant (consignes)) 
         - Bibliothèque (ressources) 
         - Blog public (blogs) 
         - Blog privé (evenements) 
@@ -104,16 +104,16 @@
     - Logos 
     - Syndication contenus généraux 
 
-  
-
 - Configuration des plugins 
     - Socialtags 
         - Squelettes &gt; Socialtags 
-        - Activer et renseigner .reseaux dans le champ CSS (pourrait etre automatisé) 
+        - Activer et renseigner .reseaux dans le champ CSS (pourrait être automatisé) 
 
     - Notifications 
 
 ### Configuration du plugin cas thématiques
+
+### 
 
 - Configuration &gt; Gestion des plugins &gt; Cicas 
     - Définir le nombre de serveurs CAS 
