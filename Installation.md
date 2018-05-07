@@ -60,14 +60,15 @@
 ### Sites de test
 - [http://th2.laclasse.com/](http://th2.laclasse.com/) 
 - [http://th2.laclasse.com/ecrire](http://th2.laclasse.com/ecrire) 
+
   
 ### Activer un site thématique après installation de SPIP (détaillé)
 
 ### 
 
-- Configuration(en gras : à faire manuellement) 
+- Configuration
     - Contenu du site 
-        - Titre du site 
+        - Titre du site (à faire manuellement)
         - Documents joints &gt; Activer 
             - Rubriques (version 2.4.0) 
 
@@ -76,7 +77,7 @@
         - Optimisation et compression : HTML, JS, CSS (google compresseur) (version 2.4.0) 
 
     - Interactivité 
-        - Envoi de mail automatique &gt; Renseigner la liste 
+        - Envoi de mail automatique &gt; Renseigner la liste (à faire manuellement)
         - Accepter l’inscription de visiteurs (version 2.4.0) 
 
     - Forums 
@@ -89,14 +90,14 @@
 - Création de la structure de données 
     - Rubriques avec les mot-clefs  (version 2.4.0) 
         - Travail des classes (travail_en_cours) 
-        - Consignes (consignes) (&gt; Nom de l’intervenant (consignes)) 
+        - Consignes (consignes) (&gt; Nom de l’intervenant (consignes)) (à faire manuellement)
         - Bibliothèque (ressources) 
         - Blog public (blogs) 
         - Blog privé (evenements) 
         - Contenu editorial (images_background) 
         - Discuter avec (agora) 
 
-    - [Auteurs](http://aqueduc.laclasse.com/ecrire/?exec=mot&id_mot=6) 
+    - [Auteurs](http://aqueduc.laclasse.com/ecrire/?exec=mot&id_mot=6) (à faire manuellement)
         - [Cré](http://aqueduc.laclasse.com/ecrire/?exec=mot&id_mot=6)er après authentification CAS 
         - Attribuer les droits 
 
