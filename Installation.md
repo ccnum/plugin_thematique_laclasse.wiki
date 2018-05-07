@@ -1,5 +1,4 @@
 ### Structure de données
-
 - Blog Projet 
 - Blog Pédagogique 
 - Contenu éditorial 
@@ -16,12 +15,8 @@
     - Consignes 
         - Auteur 
 
-  
-
 ### Nouveau Projet
-
 - Installer SPIP 
-
 - Installer et activer les plugins utiles par  
     - Configuration &gt; Gestion des plugins &gt; Inactifs &gt; Non Verrouillés 
         - Thématiques qui tire automatiquement  
@@ -63,11 +58,9 @@
   
 
 ### Sites de test
-
 - [http://th2.laclasse.com/](http://th2.laclasse.com/) 
 - [http://th2.laclasse.com/ecrire](http://th2.laclasse.com/ecrire) 
   
-
 ### Activer un site thématique après installation de SPIP (détaillé)
 
 - Configuration (en vert : à faire manuellement) 
