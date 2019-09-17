@@ -1,4 +1,4 @@
-### Structure de données
+### Structure de rubriques type dans le backoffice
 - Blog Projet 
 - Blog Pédagogique 
 - Contenu éditorial 
