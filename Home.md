@@ -1,5 +1,3 @@
-Welcome to the plugin_thematique_laclasse wiki!
-
 ### 
 
 Objectifs
