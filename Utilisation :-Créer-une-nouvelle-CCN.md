@@ -7,6 +7,8 @@ créer un virtualhost -> sur le serveur www0 -> ajouter un fichier de conf apach
 
 puis site.ecrire -> suivre processus normal -> attention choix de la base préfixe des tables enscene
 
+activer module thematique
+
 ajoiter squelettes modules,
 
 ajouter entrée dans le cas (demander à daniel)
