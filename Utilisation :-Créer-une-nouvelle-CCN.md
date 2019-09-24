@@ -30,4 +30,26 @@ mkdir IMG config local tmp
 ```
 # Ajouter un virtualhost correspondant à la nouvelle CCN
 
+```bash
+nano /etc/apache2/sites-available/thematiques.laclasse.com.conf
+```
+
+Ajoutez la ligne suivante à deux endroits du fichier :
+
+- au port 80 :
+```text
+<VirtualHost *:80>
+    [...]
+    ServerAlias ma_nouvelle_CCN.laclasse.com
+```
+
+- au port 443 :
+```text
+<IfModule mod_ssl.c>
+    <VirtualHost *:443>
+        [...]
+        ServerAlias ma_nouvelle_CCN.laclasse.com
+```
+
+
 créer un virtualhost -> sur le serveur www0 -> ajouter un fichier de conf apache dans sites-available ->thematique.conf -> ajouter serveuralias (pas accès, demander à admin du serveur)
