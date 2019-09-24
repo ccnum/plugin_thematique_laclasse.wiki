@@ -30,6 +30,8 @@ mkdir IMG config local tmp
 ```
 # Ajouter un virtualhost correspondant à la nouvelle CCN
 
+Ouvrez le fichier de configuration apache des CCN.
+
 ```bash
 nano /etc/apache2/sites-available/thematiques.laclasse.com.conf
 ```
