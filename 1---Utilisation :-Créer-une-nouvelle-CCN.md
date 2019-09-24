@@ -1,7 +1,7 @@
 Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes suivantes :
 
 - [Créer les dossiers sur le serveur](#Créer-les-dossiers-sur-le-serveur)
-- [Ajouter un virtualhost correspondant à la nouvelle CCN](#Ajouter-un-virtualhost-correspondant-à-la-nouvelle-CCN) créer un virtualhost -> sur le serveur www0 -> ajouter un fichier de conf apache dans sites-available ->thematique.conf -> ajouter serveuralias (pas accès, demander à admin du serveur)
+- [Ajouter un virtualhost correspondant à la nouvelle CCN](#Ajouter-un-virtualhost-correspondant-à-la-nouvelle-CCN) 
 - site.ecrire -> suivre processus normal -> attention choix de la base préfixe des tables enscene
 - activer module thematique
 - ajoiter squelettes ?
@@ -28,3 +28,6 @@ mkdir ma_nouvelle_CCN.laclasse.com
 cd ma_nouvelle_CCN.laclasse.com
 mkdir IMG config local tmp
 ```
+# Ajouter un virtualhost correspondant à la nouvelle CCN
+
+créer un virtualhost -> sur le serveur www0 -> ajouter un fichier de conf apache dans sites-available ->thematique.conf -> ajouter serveuralias (pas accès, demander à admin du serveur)
