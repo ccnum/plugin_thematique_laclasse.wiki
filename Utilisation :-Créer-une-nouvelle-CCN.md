@@ -2,7 +2,7 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 
 - [Créer les dossiers sur le serveur](#Créer-les-dossiers-sur-le-serveur)
 - [Ajouter un virtualhost correspondant à la nouvelle CCN](#Ajouter-un-virtualhost-correspondant-à-la-nouvelle-CCN) 
-- site.ecrire -> suivre processus normal -> attention choix de la base préfixe des tables enscene
+- [Installation du site sur SPIP](Installation du site sur SPIP)
 - activer module thematique
 - ajoiter squelettes ?
 - configurer le cas en pompant les configs des autres ccn
@@ -51,5 +51,14 @@ Ajoutez la ligne suivante à deux endroits du fichier :
         ServerAlias ma_nouvelle_CCN.laclasse.com
 ```
 
+Sauvegardez le fichier et quittez l'éditeur.
 
-créer un virtualhost -> sur le serveur www0 -> ajouter un fichier de conf apache dans sites-available ->thematique.conf -> ajouter serveuralias (pas accès, demander à admin du serveur)
+```bash
+# Puis activez le nouveau site.
+sudo a2ensite ma_nouvelle_CCN.laclasse.com
+# Et redémarrez apache.
+sudo apache2 service restart
+```
+# Installation du site sur SPIP
+
+site.ecrire -> suivre processus normal -> attention choix de la base préfixe des tables enscene
