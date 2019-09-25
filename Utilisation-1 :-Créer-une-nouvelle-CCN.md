@@ -3,6 +3,7 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 - [Créer les dossiers sur le serveur](#Créer-les-dossiers-sur-le-serveur)
 - [Ajouter un virtualhost correspondant à la nouvelle CCN](#Ajouter-un-virtualhost-correspondant-à-la-nouvelle-CCN)
 - [Installation du site sur SPIP](#Installation-du-site-sur-SPIP)
+    * [Installation des modules](#Installation-des-modules)
     * [Options de SPIP](#Options-de-SPIP)
 - activer module thematique
 - ajoiter squelettes ?
@@ -63,8 +64,13 @@ sudo apache2 service restart
 ```
 # Installation du site sur SPIP
 
-site.ecrire -> suivre processus normal -> attention choix de la base préfixe des tables enscene
+Ouvrez l'url correspondant à votre ***ma_nouvelle_CCN.laclasse.com/ecrire*** . Suivez simplement les étapes d'installation. Seule subtilité, lors du choix du préfixe des tables de la base de données, mettez simplement le nom de la CCN, _ma_nouvelle_CCN_ .
+
+## Installation des modules
+
+Une fois l'installation terminée, allez à la page ***https://ma_nouvelle_CCN.laclasse.com/ecrire/?exec=admin_plugin***.
 
 ## Options de SPIP
 
+Il ne reste plus qu'à calibrer la CCN.
 https://enscene.laclasse.com/ecrire/?exec=configurer_avancees
