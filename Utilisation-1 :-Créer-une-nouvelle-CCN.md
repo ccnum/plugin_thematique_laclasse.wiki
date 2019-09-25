@@ -5,13 +5,6 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 - [Installation du site sur SPIP](#Installation-du-site-sur-SPIP)
     * [Installation des modules](#Installation-des-modules)
     * [Options de SPIP](#Options-de-SPIP)
-- configurer le cas en pompant les configs des autres ccn
-- champ tirés du cas
-nb de serveurs cas auxquels n peut se connecter
-
-comporyement si champ auteur local vide est update via dnnées du cas
-
-comportement update dans tous les cas
 
 # Créer les dossiers sur le serveur
 
