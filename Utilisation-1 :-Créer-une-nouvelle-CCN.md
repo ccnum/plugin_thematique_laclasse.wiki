@@ -79,7 +79,10 @@ Dans la page des modules, modifiez les paramètres du CAS (https://ma_nouvelle_C
 
 ![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_12_reglage_primitif_du_cas.png "Premier réglage du CAS.")
 
+Pour plus d'informations sur les paramètres ci-dessus, reportez-vous à la [page des informations générales](Utilisation-:-Informations-générales#CAS).
+
 Puis, dans la page de configuration générale des options du CAS (https://ma_nouvelle_CCN.laclasse.com/ecrire/?exec=cicas_config), vérifiez la présence des données suivantes :
 
 ![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_13_reglage_primitif_du_cas.png "Réglages généraux du CAS.")
 
+Voilà, il ne vous restera plus qu'à importer des données, créer des rubriques.
