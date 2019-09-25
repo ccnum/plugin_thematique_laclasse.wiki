@@ -66,11 +66,27 @@ Ouvrez l'url correspondant à votre ***ma_nouvelle_CCN.laclasse.com/ecrire*** . 
 
 ## Installation des modules
 
-Une fois l'installation terminée, allez à la page ***https://archives.laclasse.com/ecrire/?exec=admin_plugin&voir=inactif***. Et activez le module _Thematiques_ le plus récent, cela devrait également installer quelques dépendances.
+Une fois l'installation terminée, allez à la page ***https://ma_nouvelle_CCN.laclasse.com/ecrire/?exec=admin_plugin&voir=inactif***. Et activez le module _Thematiques_ le plus récent, cela devrait également installer quelques dépendances.
 
 ![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_06_activer_module_thematique.png "Activation du module Thématiques")
 
 ## Options de SPIP
 
 Il ne reste plus qu'à calibrer la CCN.
-https://enscene.laclasse.com/ecrire/?exec=configurer_avancees
+
+### Régler les tailles d'images
+
+Allez à https://ma_nouvelle_CCN.laclasse.com/ecrire/?exec=configurer_avancees .
+
+![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_11_reglage_des_images_.png "Passage du traitement des images en GD2")
+
+### Régler le _Central Authentication Service_
+
+Dans la page des modules, modifiez les paramètres du CAS (https://ma_nouvelle_CCN.laclasse.com/ecrire/?exec=configurer_cicas) afin qu'ils correspondent à l'image ci-dessous :
+
+![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_12_reglage_primitif_du_cas.png "Premier réglage du CAS.")
+
+Puis, dans la page de configuration générale des options du CAS (https://ma_nouvelle_CCN.laclasse.com/ecrire/?exec=cicas_config), vérifiez la présence des données suivantes :
+
+![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_13_reglage_primitif_du_cas.png "Réglages généraux du CAS.")
+
