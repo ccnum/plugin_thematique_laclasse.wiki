@@ -3,6 +3,7 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 - [Créer les dossiers sur le serveur](#Créer-les-dossiers-sur-le-serveur)
 - [Ajouter un virtualhost correspondant à la nouvelle CCN](#Ajouter-un-virtualhost-correspondant-à-la-nouvelle-CCN)
 - [Installation du site sur SPIP](#Installation-du-site-sur-SPIP)
+    * [Options de SPIP](#Options-de-SPIP)
 - activer module thematique
 - ajoiter squelettes ?
 - configurer le cas en pompant les configs des autres ccn
@@ -64,3 +65,7 @@ sudo apache2 service restart
 # Installation du site sur SPIP
 
 site.ecrire -> suivre processus normal -> attention choix de la base préfixe des tables enscene
+
+## Options de SPIP
+
+https://enscene.laclasse.com/ecrire/?exec=configurer_avancees
