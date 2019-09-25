@@ -79,7 +79,7 @@ Dans la page des modules, modifiez les paramètres du CAS (https://ma_nouvelle_C
 
 ![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_12_reglage_primitif_du_cas.png "Premier réglage du CAS.")
 
-Pour plus d'informations sur les paramètres ci-dessus, reportez-vous à la [page des informations générales](Utilisation-:-Informations-générales#CAS).
+Pour plus d'informations sur les paramètres ci-dessus, reportez-vous à la [page des informations générales](https://github.com/ccnum/plugin_thematique_laclasse/wiki/Utilisation-:-Informations-g%C3%A9n%C3%A9rales#CAS).
 
 Puis, dans la page de configuration générale des options du CAS (https://ma_nouvelle_CCN.laclasse.com/ecrire/?exec=cicas_config), vérifiez la présence des données suivantes :
 
