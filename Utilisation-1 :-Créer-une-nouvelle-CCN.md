@@ -5,8 +5,6 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 - [Installation du site sur SPIP](#Installation-du-site-sur-SPIP)
     * [Installation des modules](#Installation-des-modules)
     * [Options de SPIP](#Options-de-SPIP)
-- activer module thematique
-- ajoiter squelettes ?
 - configurer le cas en pompant les configs des autres ccn
 - champ tirés du cas
 nb de serveurs cas auxquels n peut se connecter
@@ -68,7 +66,9 @@ Ouvrez l'url correspondant à votre ***ma_nouvelle_CCN.laclasse.com/ecrire*** . 
 
 ## Installation des modules
 
-Une fois l'installation terminée, allez à la page ***https://ma_nouvelle_CCN.laclasse.com/ecrire/?exec=admin_plugin***.
+Une fois l'installation terminée, allez à la page ***https://archives.laclasse.com/ecrire/?exec=admin_plugin&voir=inactif***. Et activez le module _Thematiques_ le plus récent, cela devrait également installer quelques dépendances.
+
+![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_06_activer_module_thematique.png "Activation du module Thématiques")
 
 ## Options de SPIP
 
