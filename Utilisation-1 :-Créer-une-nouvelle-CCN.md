@@ -7,7 +7,6 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 - activer module thematique
 - ajoiter squelettes ?
 - configurer le cas en pompant les configs des autres ccn
-- activer gd 2
 - champ tirés du cas
 nb de serveurs cas auxquels n peut se connecter
 
