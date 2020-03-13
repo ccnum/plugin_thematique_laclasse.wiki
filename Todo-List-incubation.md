@@ -1,5 +1,5 @@
 * Rendre le site acessible sur authentification (1)
-* Régler les mois dans le fichier de conf
+* Régler les mois dans le fichier de conf (1)
 * Utiliser le plugin CCN avec configuration possible CCN / incubation (1)
 * Authentification par défaut en local avec option CAS (1)
 * Changer barre du haut (1)
