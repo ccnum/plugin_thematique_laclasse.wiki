@@ -55,7 +55,7 @@ sudo apache2 service restart
 ```
 # Installation du site sur SPIP
 
-Ouvrez l'url correspondant à votre ***ma_nouvelle_CCN.laclasse.com/ecrire*** . Suivez simplement les étapes d'installation. Seule subtilité, lors du choix du préfixe des tables de la base de données, mettez simplement le nom de la CCN, _ma_nouvelle_CCN_ .
+Ouvrez l'url correspondant à votre ***ma_nouvelle_CCN.laclasse.com/spip_loader.php*** . Suivez simplement les étapes d'installation. Seule subtilité, lors du choix du préfixe des tables de la base de données, mettez simplement le nom de la CCN, _ma_nouvelle_CCN_ .
 
 ## Installation des modules
 
