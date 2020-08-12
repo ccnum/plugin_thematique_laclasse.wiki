@@ -4,8 +4,14 @@ Essais exploratoires. À compléter/corriger dès que j'aurai sous la main quelq
 
 # Étape 1 : créer une nouvelle rubrique année
 
-À la racine du site, créez une nouvelle rubrique avec le numéro de l'année.
+À la racine du site, créez une nouvelle rubrique avec le numéro de l'année. Exemple : ___2020___ pour l'année scolaire 2020-2021
 
-Exemple : ___2020___ pour l'année scolaire 2020-2021
+Créez-lui deux sous-rubriques nommées ___Consignes___ et ___Travail des classes___.
+
+Assignez des mots-clef à ces deux sous-rubriques :
+- _consignes_ à ___Consignes___
+- _travail_en_cours_ à ___Travail des classes___
+
+
 
 # Étape 2 :
