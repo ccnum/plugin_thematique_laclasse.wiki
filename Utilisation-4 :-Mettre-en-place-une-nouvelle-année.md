@@ -14,4 +14,6 @@ Assignez des mots-clef à ces deux sous-rubriques :
 
 
 
-# Étape 2 :
+# Étape 2 : Mettre à jour l'année courante
+
+/home/paracine/thematiques.laclasse.com/www/plugins/plugin_thematique_laclasse_v3
