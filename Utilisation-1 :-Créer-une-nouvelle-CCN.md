@@ -62,7 +62,9 @@ Cette étape diffère en fonction du contexte. -> voir avec Daniel
 
 # Installation du site sur SPIP
 
-Ouvrez l'url correspondant à votre ***ma_nouvelle_CCN.laclasse.com/spip_loader.php*** . Suivez simplement les étapes d'installation. Seule subtilité, lors du choix du préfixe des tables de la base de données, mettez simplement le nom de la CCN, _ma_nouvelle_CCN_ .
+[Téléchargez le script d'installation de spip](https://www.spip.net/spip-dev/INSTALL/spip_loader.php) et placez-le à la base commune de la ferme à SPIP ***~/thematiques.laclasse.com/www***.
+
+Ouvrez l'url correspondant à votre ***ma_nouvelle_CCN.laclasse.com/ecrire*** . Suivez simplement les étapes d'installation. Seule subtilité, lors du choix du préfixe des tables de la base de données, mettez simplement le nom de la CCN, _ma_nouvelle_CCN_ .
 
 ## Installation des modules
 
