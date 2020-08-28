@@ -95,3 +95,11 @@ Puis, dans la page de configuration générale des options du CAS (https://ma_no
 ![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_13_reglage_primitif_du_cas.png "Réglages généraux du CAS.")
 
 Voilà, il ne vous restera plus qu'à importer des données, créer des rubriques.
+
+# Préparer la première année
+
+Créez vos premières rubriques pour permettre un début de fonctionnement.
+
+`racine -> 2020` (remplacez le numéro de l'année par celle qui vous correspond)
+`racine -> 2020 -> Consignes` (rubrique avec un mot-clef `consignes` provenant du groupe de mot-clef `Contenus`)
+`racine -> 2020 -> Travail des classes` (rubrique avec un mot-clef `travail_en_cours` provenant du groupe de mot-clef `Contenus`)
