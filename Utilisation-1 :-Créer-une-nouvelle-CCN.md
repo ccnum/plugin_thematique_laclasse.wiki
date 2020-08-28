@@ -6,6 +6,7 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 - [Installation du site sur SPIP](#Installation-du-site-sur-SPIP)
     * [Installation des modules](#Installation-des-modules)
     * [Options de SPIP](#Options-de-SPIP)
+- [Préparer la première année](#Prparer-la-premire-anne)
 
 # Créer les dossiers sur le serveur
 
@@ -100,6 +101,6 @@ Voilà, il ne vous restera plus qu'à importer des données, créer des rubrique
 
 Créez vos premières rubriques pour permettre un début de fonctionnement.
 
-`racine -> 2020` (remplacez le numéro de l'année par celle qui vous correspond)
-`racine -> 2020 -> Consignes` (rubrique avec un mot-clef `consignes` provenant du groupe de mot-clef `Contenus`)
-`racine -> 2020 -> Travail des classes` (rubrique avec un mot-clef `travail_en_cours` provenant du groupe de mot-clef `Contenus`)
+- `racine -> 2020` (remplacez le numéro de l'année par celle qui vous correspond)
+- `racine -> 2020 -> Consignes` (rubrique avec un mot-clef `consignes` provenant du groupe de mot-clef `Contenus`)
+- `racine -> 2020 -> Travail des classes` (rubrique avec un mot-clef `travail_en_cours` provenant du groupe de mot-clef `Contenus`)
