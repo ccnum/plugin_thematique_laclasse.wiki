@@ -6,7 +6,7 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 - [Installation du site sur SPIP](#Installation-du-site-sur-SPIP)
     * [Installation des modules](#Installation-des-modules)
     * [Options de SPIP](#Options-de-SPIP)
-- [Préparer la première année](#Prparer-la-premire-anne)
+- [Préparer la première année](#Préparer-la-première-année)
 
 # Créer les dossiers sur le serveur
 
