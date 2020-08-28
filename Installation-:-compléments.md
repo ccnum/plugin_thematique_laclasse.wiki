@@ -4,4 +4,12 @@
 
 Pour une meilleure utilisation des CCN côté rédacteur, il est recommandé d'installer des modules supplémentaires. Parmi ceux-ci : 
 
-- [duplicator](https://contrib.spip.net/Plugin-Duplicator) (permet de dupliquer des rubriques, très pratique pour créer de nouvelles années)
+#### Duplicator
+
+[Duplicator](https://contrib.spip.net/Plugin-Duplicator) permet de dupliquer des rubriques, très pratique pour préparer et mettre en place rapidement de nouvelles années.
+
+Pensez juste à le configurer.
+
+![Accès à la configuration de Duplicator](https://photos.erasme.org/images/2020/08/28/duplicator_bouton_configuration.png)
+
+![Configuration de Duplicator](https://photos.erasme.org/images/2020/08/28/config_duplicator.png)
