@@ -2,6 +2,7 @@ Afin de créer un nouveau site de CCN, il sera nécessaire de suivre les étapes
 
 - [Créer les dossiers sur le serveur](#Créer-les-dossiers-sur-le-serveur)
 - [Ajouter un virtualhost correspondant à la nouvelle CCN](#Ajouter-un-virtualhost-correspondant-à-la-nouvelle-CCN)
+- [Activez les DNS](#activez-les-dns)
 - [Installation du site sur SPIP](#Installation-du-site-sur-SPIP)
     * [Installation des modules](#Installation-des-modules)
     * [Options de SPIP](#Options-de-SPIP)
@@ -48,11 +49,17 @@ Ajoutez la ligne suivante à deux endroits du fichier :
 Sauvegardez le fichier et quittez l'éditeur.
 
 ```bash
-# Puis activez le nouveau site.
-sudo a2ensite ma_nouvelle_CCN.laclasse.com
+# Testez le bon ordre du fichier.
+apachectl -t
 # Et redémarrez apache.
-sudo apache2 service restart
+sudo service apache2 reload
 ```
+
+# Activez les DNS
+
+Cette étape diffère en fonction du contexte. -> voir avec Daniel
+
+
 # Installation du site sur SPIP
 
 Ouvrez l'url correspondant à votre ***ma_nouvelle_CCN.laclasse.com/spip_loader.php*** . Suivez simplement les étapes d'installation. Seule subtilité, lors du choix du préfixe des tables de la base de données, mettez simplement le nom de la CCN, _ma_nouvelle_CCN_ .
