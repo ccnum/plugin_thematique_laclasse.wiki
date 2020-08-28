@@ -101,7 +101,6 @@ LaclassePrenom = nom
 LaclasseNom = nom
 ENTPersonRoles = ent_statut
 MailAdressePrincipal = email
-
 ```
 
 
