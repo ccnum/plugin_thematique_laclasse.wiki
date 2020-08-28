@@ -95,6 +95,16 @@ Puis, dans la page de configuration générale des options du CAS (https://ma_no
 
 ![alt text](https://photos.erasme.org/images/2019/09/25/spip_installation_13_reglage_primitif_du_cas.png "Réglages généraux du CAS.")
 
+```text
+laclasse = ent
+LaclassePrenom = nom
+LaclasseNom = nom
+ENTPersonRoles = ent_statut
+MailAdressePrincipal = email
+
+```
+
+
 Voilà, il ne vous restera plus qu'à importer des données, créer des rubriques.
 
 # Préparer la première année
