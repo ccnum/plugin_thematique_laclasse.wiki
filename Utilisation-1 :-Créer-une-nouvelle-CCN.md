@@ -103,6 +103,7 @@ ENTPersonRoles = ent_statut
 MailAdressePrincipal = email
 ```
 
+Une dernière chose très importante (mais sur laquelle vous n'aurez pas forcément la main) consiste à autoriser la CCN dans le CAS lui-même. Demandez au sysadmin qui en a la charge (Daniel en l'occurence).
 
 Voilà, il ne vous restera plus qu'à importer des données, créer des rubriques.
 
