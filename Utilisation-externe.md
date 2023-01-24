@@ -37,6 +37,21 @@ rm spip-master.zip
 
 ```sh
 // Anticipons les problèmes. SPIP a besoin que lui soient créés certains dossiers qu'il pourra utiliser à sa guise.
-mkdir -p /var/www/html/nouvelle_ccn/plugins/auto && chown -R www-data:www-data /var/www/html/nouvelle_ccn/
+mkdir -p /var/www/html/nouvelle_ccn/plugins/auto /var/www/html/nouvelle_ccn/IMG/ /var/www/html/nouvelle_ccn/tmp/ /var/www/html/nouvelle_ccn/local/ /var/www/html/nouvelle_ccn/config/
+
 ```
 
+Il ne vous reste plus qu'à visiter cette adresse : [http://localhost/nouvelle_ccn/ecrire/](http://localhost/nouvelle_ccn/ecrire/) qui devrait vous afficher ceci :
+![accueil_install](https://user-images.githubusercontent.com/17986933/214249722-4841e836-2820-400b-8df1-1b7505533ec4.jpg)
+
+Suivez-en simplement les instructions et vous aurez un SPIP bien installé.
+
+## Installation des squelettes CCN
+
+```sh
+// Je suggère d'installer les squelettes via GIT.
+// La branche installée est celle de développement sur SPIP4 : dev-spip4 (changez pour une autre si vous le désirez)
+git clone --branch dev-spip4 https://github.com/ccnum/plugin_air_laclasse.git /var/www/html/nouvelle_ccn/squelettes/
+```
+
+Retournez dans l'[interface admin de votre ccn](http://localhost/nouvelle_ccn/ecrire/), et activez-y le nouveau module.
