@@ -49,7 +49,7 @@ Suivez-en simplement les instructions et vous aurez un SPIP bien installé.
 ## Installation des squelettes CCN
 
 ```sh
-// Je suggère d'installer les squelettes via GIT.
+// Je suggère d\'installer les squelettes via GIT.
 // La branche installée est celle de développement sur SPIP4 : dev-spip4 (changez pour une autre si vous le désirez)
 git clone --branch dev-spip4 https://github.com/ccnum/plugin_air_laclasse.git /var/www/html/nouvelle_ccn/squelettes/
 ```
