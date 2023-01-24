@@ -24,19 +24,19 @@ En vous connectant sur [http://localhost/nouvelle_ccn/](http://localhost/nouvell
 
 À présent, téléchargez la version de SPIP que vous désirez (SPIP3 pour le moment).
 ```sh
-// Si vous avez choisi SPIP3 (et avez donc PHP5)
+# Si vous avez choisi SPIP3 (et avez donc PHP5)
 wget https://files.spip.net/spip/archives/spip-v3.2.17.zip
 unzip spip-v3.2.17.zip -d /var/www/html/nouvelle_ccn/
 rm spip-v3.2.17.zip
 
-// Si vous avez choisi SPIP4
+# Si vous avez choisi SPIP4
 wget https://files.spip.net/spip/dev/spip-master.zip
 unzip spip-master.zip -d /var/www/html/nouvelle_ccn/
 rm spip-master.zip
 ```
 
 ```sh
-// Anticipons les problèmes. SPIP a besoin que lui soient créés certains dossiers qu'il pourra utiliser à sa guise.
+# Anticipons les problèmes. SPIP a besoin que lui soient créés certains dossiers qu'il pourra utiliser à sa guise.
 mkdir -p /var/www/html/nouvelle_ccn/plugins/auto /var/www/html/nouvelle_ccn/IMG/ /var/www/html/nouvelle_ccn/tmp/ /var/www/html/nouvelle_ccn/local/ /var/www/html/nouvelle_ccn/config/
 
 ```
@@ -49,8 +49,8 @@ Suivez-en simplement les instructions et vous aurez un SPIP bien installé.
 ## Installation des squelettes CCN
 
 ```sh
-// Je suggère d\'installer les squelettes via GIT.
-// La branche installée est celle de développement sur SPIP4 : dev-spip4 (changez pour une autre si vous le désirez)
+# Je suggère d'installer les squelettes via GIT.
+# La branche installée est celle de développement sur SPIP4 : dev-spip4 (changez pour une autre si vous le désirez)
 git clone --branch dev-spip4 https://github.com/ccnum/plugin_air_laclasse.git /var/www/html/nouvelle_ccn/squelettes/
 ```
 
